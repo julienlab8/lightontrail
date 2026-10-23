@@ -76,6 +76,10 @@ Village LIGHT ON
 
 Départ, arrivée, ravitaillement final, stands et buvette : tout est au même endroit, à Celles-sur-Plaine.
 
+#### Médaille finisher
+
+Sur le 17, le 37 comme sur le 54, chaque arrivant repart avec sa médaille, juste après la ligne d'arrivée.
+
 #### Stands & partenaires
 
 Les partenaires et les acteurs du Pays des Lacs installent leurs stands au Village LIGHT ON, du retrait des dossards jusqu'aux podiums.

@@ -14,7 +14,7 @@ Comparatif
 
 ### Les trois formats en un coup d'œil.
 
-Dimanche 4 avril 2027, départ et arrivée au Village LIGHT ON à Celles-sur-Plaine. Même lac, trois façons d'en faire le tour.
+Dimanche 4 avril 2027, départ et arrivée au Village LIGHT ON à Celles-sur-Plaine. Même lac, trois façons d'en faire le tour. Et sur les trois distances, chaque arrivant repart avec sa médaille finisher, juste après la ligne.
 
 Comparatif des parcours du LIGHT ON TRAIL Pierre-Percée\*\*\* 2027
 
