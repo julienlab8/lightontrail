@@ -36,6 +36,17 @@ Aperçu local : `python3 -m http.server 8080` à la racine, puis http://localhos
 - Chaque page doit proposer un bouton S'inscrire bien visible ; un seul bouton plein par groupe de boutons.
 - Les styles de la refonte sont à la fin de `assets/css/site.css` ; changer le `?v=` des liens CSS/JS après chaque modification.
 
+## Carte & profil des parcours (17/11/2026)
+
+- Section « Carte & profil » de chaque parcours sur `courses.html` (FR/EN/DE) : composant repris de LIGHT ON BIKE (`assets/js/parcours.js`, Leaflet auto-hébergé dans `assets/vendor/leaflet/`, chargé à l'approche de la carte).
+- Données générées : `python3 tools/build_routes.py` lit les GPX (`assets/gpx/`) et `tools/parcours.json` (points clés : type sommet/ravito, km, nom), et écrit `assets/data/routes.js`. Les altitudes et distances viennent toujours du GPX : ne jamais les saisir à la main. Relancer le script après tout changement de GPX ou de points clés, puis changer le `?v=` de `routes.js`.
+- Points clés validés par Julien le 17/11/2026. Ravitos en carré blanc, sommets en carré noir.
+
+## Bandeau promo (Black Friday 2026)
+
+- Bandeau orange `.promo-bar` en haut de toutes les pages : -15 % avec le code BF2026 jusqu'au dimanche 29/11/2026 23h59. Un petit script juste après le bandeau le retire seul à partir du 30/11/2026 0h (heure de Paris).
+- À supprimer du HTML après l'offre (bloc commenté « BANDEAU BLACK FRIDAY » dans chaque page). Les styles `.promo-bar`/`.pb-*` et le script de copie du code dans `site.js` peuvent resservir pour une prochaine offre.
+
 ## Ton rédactionnel LIGHT ON
 
 LIGHT ON crée des événements sportifs outdoor : triathlon, trail, running.

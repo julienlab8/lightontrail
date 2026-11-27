@@ -46,6 +46,9 @@
     var toggle = document.getElementById('navToggle');
     var links = document.getElementById('navLinks');
     function setOpen(open) {
+      // un bandeau au-dessus du menu (promo) : on amène d'abord l'en-tête en haut de l'écran, sous lequel s'ouvre le menu
+      var head = document.querySelector('header.nav'), top = head ? head.getBoundingClientRect().top : 0;
+      if (open && top > 0) window.scrollBy({ top: top, behavior: 'instant' });
       links.classList.toggle('open', open);
       toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
       toggle.setAttribute('aria-label', open ? siteT('menuClose', 'Fermer le menu') : siteT('menuOpen', 'Ouvrir le menu'));
@@ -122,5 +125,26 @@
       }
       note.textContent = siteT('newsThanks', 'Merci ! Vérifiez votre boîte mail pour confirmer votre inscription.');
       setTimeout(function () { form.reset(); }, 200);
+    });
+  })();
+
+  // Bandeau promo : un clic sur le code le copie
+  (function () {
+    var btn = document.querySelector('.pb-code');
+    if (!btn) return;
+    var label = btn.innerHTML, done = ({ fr: 'Copié', en: 'Copied', de: 'Kopiert' })[SITE_LANG] || 'Copié', t = null;
+    btn.addEventListener('click', function () {
+      var code = btn.getAttribute('data-copy');
+      var ok = function () {
+        btn.textContent = done; clearTimeout(t);
+        t = setTimeout(function () { btn.innerHTML = label; }, 1600);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(code).then(ok, function () {});
+      else {
+        var ta = document.createElement('textarea'); ta.value = code; ta.setAttribute('readonly', ''); ta.style.position = 'absolute'; ta.style.left = '-9999px';
+        document.body.appendChild(ta); ta.select();
+        try { if (document.execCommand('copy')) ok(); } catch (e) {}
+        ta.remove();
+      }
     });
   })();

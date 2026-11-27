@@ -1,0 +1,37 @@
+{
+  "_lisezmoi": "Points clés de chaque parcours, repris par tools/build_routes.py. type : sommet, col ou ravito. km : position sur la trace GPX. L'altitude n'est jamais saisie : elle est lue dans le GPX au km indiqué (pour un sommet, au point le plus haut dans les 200 m autour). lieu : précision facultative affichée dans l'infobulle et la légende. nom_en / nom_de : traduction facultative du nom pour les pages anglaise et allemande.",
+  "17": {
+    "gpx": "assets/gpx/trail-17km-pierre-percee-2026.gpx",
+    "openrunner": "https://www.openrunner.com/route-details/20906641-trail-17-km-pierre-percee",
+    "points": [
+      { "type": "sommet", "nom": "Sous le Vohné", "nom_en": "Below the Vohné", "nom_de": "Unterhalb des Vohné", "km": 2.9 },
+      { "type": "ravito", "lieu": "Col de la Vierge Clarisse", "km": 11.1 },
+      { "type": "sommet", "nom": "Rocher d'Ortomont", "km": 14.1 }
+    ]
+  },
+  "37": {
+    "gpx": "assets/gpx/trail-37km-pierre-percee-2026.gpx",
+    "openrunner": "https://www.openrunner.com/route-details/23430555-trail-37-km-pierre-percee",
+    "points": [
+      { "type": "sommet", "nom": "Sous le Vohné", "nom_en": "Below the Vohné", "nom_de": "Unterhalb des Vohné", "km": 2.9 },
+      { "type": "ravito", "lieu": "Col de la Vierge Clarisse", "km": 11.1 },
+      { "type": "ravito", "lieu": "Col de la Chapelotte", "km": 26.1 },
+      { "type": "sommet", "nom": "Rocher d'Ortomont", "km": 34.8 }
+    ]
+  },
+  "54": {
+    "gpx": "assets/gpx/trail-54km-pierre-percee-2026.gpx",
+    "openrunner": "https://www.openrunner.com/route-details/23435863-trail-54-km-pierre-percee",
+    "points": [
+      { "type": "sommet", "nom": "Sous le Vohné", "nom_en": "Below the Vohné", "nom_de": "Unterhalb des Vohné", "km": 3.0 },
+      { "type": "ravito", "lieu": "Col de la Vierge Clarisse", "km": 11.1 },
+      { "type": "ravito", "km": 28.3 },
+      { "type": "sommet", "nom": "Haut de Chaumont", "km": 30.8 },
+      { "type": "sommet", "nom": "Col de la Borne", "km": 36.4 },
+      { "type": "sommet", "nom": "Haut des Roches", "km": 40.8 },
+      { "type": "ravito", "lieu": "Col de la Chapelotte", "km": 43.4 },
+      { "type": "sommet", "nom": "Pierre à Cheval", "km": 46.9 },
+      { "type": "sommet", "nom": "Rocher d'Ortomont", "km": 52.1 }
+    ]
+  }
+}

@@ -68,7 +68,15 @@ Ils l'ont couru en 2026
 
 **Océane G.**
 
-Tracé interactif et profil altimétrique du 17 KM\*. Téléchargez le fichier GPX depuis OpenRunner.
+#### Carte & profil
+
+[Ouvrir sur OpenRunner](https://www.openrunner.com/route-details/20906641-trail-17-km-pierre-percee)
+
+Carte interactive du 17 KM\*. Elle ne s'affiche pas ? [Voir le tracé sur OpenRunner](https://www.openrunner.com/route-details/20906641-trail-17-km-pierre-percee)
+
+Survolez ou touchez le profil pour suivre le parcours sur la carte
+
+Tracé et profil altimétrique du 17 KM\*, calculés à partir de la [trace GPX](https://www.lightontrail.com/assets/gpx/trail-17km-pierre-percee-2026.gpx). D : départ et arrivée, au Village LIGHT ON. sommets, ravitaillement.
 
 ### 37 KM\*\*
 
@@ -108,7 +116,15 @@ Ils l'ont couru en 2026
 
 **Audrey T.**
 
-Tracé interactif et profil altimétrique du 37 KM\*\*. Téléchargez le fichier GPX depuis OpenRunner.
+#### Carte & profil
+
+[Ouvrir sur OpenRunner](https://www.openrunner.com/route-details/23430555-trail-37-km-pierre-percee)
+
+Carte interactive du 37 KM\*\*. Elle ne s'affiche pas ? [Voir le tracé sur OpenRunner](https://www.openrunner.com/route-details/23430555-trail-37-km-pierre-percee)
+
+Survolez ou touchez le profil pour suivre le parcours sur la carte
+
+Tracé et profil altimétrique du 37 KM\*\*, calculés à partir de la [trace GPX](https://www.lightontrail.com/assets/gpx/trail-37km-pierre-percee-2026.gpx). D : départ et arrivée, au Village LIGHT ON. sommets, ravitaillements.
 
 ### 54 KM\*\*\*
 
@@ -138,7 +154,15 @@ Nouveau en 2027
 
 Pas encore de retours sur le 54 KM\*\*\*. Les premiers, ce sera vous.
 
-Tracé interactif et profil altimétrique du 54 KM\*\*\*. Téléchargez le fichier GPX depuis OpenRunner.
+#### Carte & profil
+
+[Ouvrir sur OpenRunner](https://www.openrunner.com/route-details/23435863-trail-54-km-pierre-percee)
+
+Carte interactive du 54 KM\*\*\*. Elle ne s'affiche pas ? [Voir le tracé sur OpenRunner](https://www.openrunner.com/route-details/23435863-trail-54-km-pierre-percee)
+
+Survolez ou touchez le profil pour suivre le parcours sur la carte
+
+Tracé et profil altimétrique du 54 KM\*\*\*, calculés à partir de la [trace GPX](https://www.lightontrail.com/assets/gpx/trail-54km-pierre-percee-2026.gpx). D : départ et arrivée, au Village LIGHT ON. sommets, ravitaillements.
 
 Règlement
 
